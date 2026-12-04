@@ -22,15 +22,14 @@ The roast engine:
 git clone https://github.com/pandyclaw/roast-my-portfolio.git
 cd roast-my-portfolio
 npm install
-echo "ANTHROPIC_API_KEY=your_key_here" > .env.local
 npm run dev
 ```
 
-Requires an [Anthropic API key](https://console.anthropic.com/).
+No API keys required. Roasts are generated server-side using pattern-matched financial analysis — no external API calls, zero cost, instant responses.
 
 ## Built with
 
-Next.js 16 · TypeScript · Anthropic Claude API · Tailwind CSS
+Next.js 16 · TypeScript · Tailwind CSS
 
 ## License
 
